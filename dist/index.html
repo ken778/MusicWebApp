@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="manifest" href="/assets/manifest-DlA6652R.webmanifest" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0f172a" />
+    <title>For You – Music & Visuals</title>
+    <script type="module" crossorigin src="/assets/index-D2LKdYoo.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-D5x0ABpb.css">
+  </head>
+  <body class="bg-slate-950 text-slate-50">
+    <div id="root"></div>
+  </body>
+  <script>
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", () => {
+        navigator.serviceWorker
+          .register("/service-worker.js")
+          .catch((err) => console.error("SW registration failed", err));
+      });
+    }
+  </script>
+</html>
+
